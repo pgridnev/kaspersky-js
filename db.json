@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Иван Иванов",
+      "email": "ivan@company.com",
+      "groupId": 1
+    },
+    {
+      "id": "2",
+      "name": "Мария Петрова",
+      "email": "maria@company.com",
+      "groupId": 1
+    },
+    {
+      "id": "3",
+      "name": "Сергей Козлов",
+      "email": "sergey@company.com",
+      "groupId": 2
+    },
+    {
+      "id": "4",
+      "name": "Анна Смирнова",
+      "email": "anna@company.com",
+      "groupId": 3
+    },
+    {
+      "id": "3a83",
+      "name": "Елизавета Локатова",
+      "email": "eliza@company.com",
+      "groupId": 2
+    },
+    {
+      "id": "db15",
+      "name": "Сергей Локатов",
+      "email": "sergey.l@company.com",
+      "groupId": 3
+    }
+  ],
+  "groups": [
+    {
+      "id": "1",
+      "name": "Бухгалтерия"
+    },
+    {
+      "id": "2",
+      "name": "Отдел кадров"
+    },
+    {
+      "id": "3",
+      "name": "Руководство"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
